@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yayakin Links | Gaming Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap');
+
+        body {
+            background: radial-gradient(circle at center, #1a1a2e 0%, #0f0f1a 100%);
+            font-family: 'Rajdhani', sans-serif;
+            color: #e0e0e0;
+            overflow-x: hidden;
+        }
+
+        .gaming-font {
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .link-card:hover {
+            background: rgba(0, 242, 255, 0.1);
+            border-color: #00f2ff;
+            transform: translateY(-3px);
+            box-shadow: 0 0 20px rgba(0, 242, 255, 0.3);
+        }
+
+        .neon-glow {
+            text-shadow: 0 0 10px rgba(0, 242, 255, 0.7);
+        }
+
+        .avatar-border {
+            position: relative;
+            padding: 4px;
+            background: linear-gradient(45deg, #ff00ea, #00f2ff);
+            border-radius: 50%;
+            animation: rotate-gradient 3s linear infinite;
+        }
+
+        @keyframes rotate-gradient {
+            0% { filter: hue-rotate(0deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center py-12 px-4">
+
+    <!-- Background Decoration -->
+    <div class="fixed top-[-10%] left-[-10%] w-[40%] h-[40%] bg-purple-600/10 blur-[120px] rounded-full"></div>
+    <div class="fixed bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-cyan-600/10 blur-[120px] rounded-full"></div>
+
+    <div class="w-full max-w-md z-10">
+        
+        <!-- Header / Profile Section -->
+        <div class="flex flex-col items-center mb-10 text-center">
+            <div class="avatar-border mb-4">
+                <div class="w-24 h-24 rounded-full overflow-hidden bg-gray-800">
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=yayakin" alt="Avatar Yayakin" class="w-full h-full object-cover" onerror="this.src='https://via.placeholder.com/150'">
+                </div>
+            </div>
+            <h1 class="gaming-font text-2xl font-bold tracking-widest neon-glow uppercase">@yayakin</h1>
+            <p class="text-gray-400 mt-2 font-medium tracking-wide">Owner yayakin | Streamer | Yayakin v1</p>
+            <div class="flex gap-4 mt-4">
+                <span class="px-3 py-1 bg-cyan-500/20 text-cyan-400 rounded-full text-xs border border-cyan-500/30 uppercase font-bold">Content Creator</span>
+                <span class="px-3 py-1 bg-purple-500/20 text-purple-400 rounded-full text-xs border border-purple-500/30 uppercase font-bold">Roblox</span>
+            </div>
+        </div>
+
+        <!-- Links Section -->
+        <div class="space-y-4">
+            <!-- Discord -->
+            <a href="https://discord.com/invite/3KRBfT6W" target="_blank" class="link-card glass-card flex items-center p-4 rounded-xl group">
+                <div class="p-3 bg-indigo-600/20 rounded-lg mr-4 group-hover:bg-indigo-600/40">
+                    <i data-lucide="message-square" class="w-6 h-6 text-indigo-400"></i>
+                </div>
+                <div class="flex-grow">
+                    <h3 class="font-bold text-lg">Discord Community</h3>
+                    <p class="text-sm text-gray-500">Join server discord kami untuk mabar!</p>
+                </div>
+                <i data-lucide="external-link" class="w-5 h-5 text-gray-600"></i>
+            </a>
+
+            <!-- Saweria -->
+            <a href="https://saweria.co/yayakingenk" target="_blank" class="link-card glass-card flex items-center p-4 rounded-xl group">
+                <div class="p-3 bg-orange-600/20 rounded-lg mr-4 group-hover:bg-orange-600/40">
+                    <i data-lucide="heart" class="w-6 h-6 text-orange-400"></i>
+                </div>
+                <div class="flex-grow">
+                    <h3 class="font-bold text-lg">Support Me (Saweria)</h3>
+                    <p class="text-sm text-gray-500">Dukung stream ini agar tetap menyala.</p>
+                </div>
+                <i data-lucide="external-link" class="w-5 h-5 text-gray-600"></i>
+            </a>
+
+            <!-- Roblox Map -->
+            <a href="https://www.roblox.com/share?code=50da84c680c3cf4eb0e3d683934bde55&type=ExperienceDetails&stamp=1768372258326" target="_blank" class="link-card glass-card flex items-center p-4 rounded-xl group">
+                <div class="p-3 bg-blue-600/20 rounded-lg mr-4 group-hover:bg-blue-600/40">
+                    <i data-lucide="map" class="w-6 h-6 text-blue-400"></i>
+                </div>
+                <div class="flex-grow">
+                    <h3 class="font-bold text-lg">My Roblox Map</h3>
+                    <p class="text-sm text-gray-500">Mainkan pengalaman seru di map saya!</p>
+                </div>
+                <i data-lucide="external-link" class="w-5 h-5 text-gray-600"></i>
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <p class="text-center text-gray-600 text-xs mt-20 uppercase tracking-widest font-bold">
+            &copy; 2024 Yayakin. All Rights Reserved.
+        </p>
+    </div>
+
+    <script>
+        // Inisialisasi Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
